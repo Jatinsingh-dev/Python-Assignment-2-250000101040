@@ -1,0 +1,6 @@
+print("2 + 3 * 4 =", 2 + 3 * 4)
+print("(2 + 3) * 4 =", (2 + 3) * 4)
+print("2 ** 3 ** 2 =", 2 ** 3 ** 2)
+print("10 - 4 + 2 =", 10 - 4 + 2)
+print("20 // 3 * 2 =", 20 // 3 * 2)
+print("not False and False =", not False and False)
